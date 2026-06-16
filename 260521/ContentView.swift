@@ -7,18 +7,36 @@
 
 import SwiftUI
 
+import SwiftUI
+
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            
+            HomeView()
+                .tabItem {
+                    Label("首頁", systemImage: "house")
+                }
+            
+            AddEventView()
+                .tabItem {
+                    Label("新增", systemImage: "plus.circle")
+                }
+            
+            HistoryView()
+                .tabItem {
+                    Label("紀錄", systemImage: "list.bullet")
+                }
+            
+            SettingsView()
+                .tabItem {
+                    Label("分析", systemImage: "chart.bar")
+                }
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(AppData())
 }

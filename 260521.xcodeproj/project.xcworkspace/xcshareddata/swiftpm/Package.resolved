@@ -1,0 +1,15 @@
+{
+  "originHash" : "b0ff04434997b625d62591aa669d8445adbc2a1892429dfb6934dd2f7b3fa80e",
+  "pins" : [
+    {
+      "identity" : "chartview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apppear/chartview.git",
+      "state" : {
+        "revision" : "2a1572430eacc31311a9b23d7dfa1e9cf9e49234",
+        "version" : "2.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

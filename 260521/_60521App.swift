@@ -6,12 +6,21 @@
 //
 
 import SwiftUI
+import TipKit
 
 @main
 struct _60521App: App {
+    
+    @StateObject var data = AppData()
+    
+    init() {
+        try? Tips.configure()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(data)
         }
     }
 }
